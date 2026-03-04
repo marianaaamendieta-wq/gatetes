@@ -1,0 +1,173 @@
+:root {
+  --bg: linear-gradient(160deg, #ffe8f3, #e6f7ff 45%, #f6edff);
+  --panel: rgba(255, 255, 255, 0.7);
+  --text: #6e5e7c;
+  --accent: #ff8eb5;
+  --mint: #a8f0dc;
+  --lav: #cab6ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+.sparkles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(#ffffffcc 1px, transparent 1px);
+  background-size: 24px 24px;
+  animation: twinkle 4s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes twinkle {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-24px);
+  }
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 1rem auto;
+  flex-wrap: wrap;
+}
+
+main {
+  width: min(1100px, 95%);
+  margin: 0 auto 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 2px solid #ffffff;
+  border-radius: 24px;
+  padding: 1rem;
+  box-shadow: 0 12px 20px #c7d3ff44;
+  backdrop-filter: blur(4px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.8rem;
+}
+
+.kitten-card {
+  background: #fff8ff;
+  border-radius: 18px;
+  padding: 0.8rem;
+  border: 1px solid #ffd3e8;
+}
+
+.kitten-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-bottom: 0.4rem;
+  display: inline-block;
+  animation: floaty 2.6s ease-in-out infinite;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+button,
+select {
+  border-radius: 999px;
+  border: none;
+  padding: 0.45rem 0.9rem;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: #ffd5e6;
+  color: #6b527f;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.04);
+  filter: brightness(1.05);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.primary {
+  background: linear-gradient(90deg, #ffb2d0, #c4b6ff);
+  color: white;
+}
+
+.custom-controls {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.custom-controls label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.games article {
+  background: #fdf6ff;
+  border-radius: 14px;
+  padding: 0.8rem;
+}
+
+.result {
+  min-height: 1.5rem;
+  font-weight: 700;
+}
+
+.house-preview {
+  margin-top: 0.9rem;
+  min-height: 90px;
+  border-radius: 16px;
+  border: 1px dashed #cdb2ff;
+  padding: 0.8rem;
+  background: linear-gradient(#ffe6f3, #ffffff);
+}
+
+.anim-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
