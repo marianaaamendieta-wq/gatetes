@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kitty Dreamland</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sparkles" aria-hidden="true"></div>
+    <header class="hero">
+      <h1>🐾 Kitty Dreamland</h1>
+      <p>
+        Adopta gatitos mágicos, cuídalos con amor y crea el hogar pastel más adorable del
+        universo.
+      </p>
+      <div class="stats">
+        <span>🪙 Monedas: <strong id="coins">0</strong></span>
+        <span>💖 Corazones: <strong id="hearts">5</strong></span>
+      </div>
+      <button id="musicToggle" class="primary">🎵 Activar lo-fi</button>
+    </header>
+
+    <main>
+      <section class="panel" id="adoptionPanel">
+        <h2>🌈 Adopción de gatitos</h2>
+        <div id="kittens" class="grid"></div>
+      </section>
+
+      <section class="panel" id="customPanel">
+        <h2>🎀 Personalización</h2>
+        <p id="selectedKittenText">Selecciona un gatito adoptado para personalizarlo.</p>
+        <div class="custom-controls">
+          <label>Moño
+            <select id="bowSelect">
+              <option value="Sin moño">Sin moño</option>
+              <option value="Moño rosa">Moño rosa</option>
+              <option value="Moño celeste">Moño celeste</option>
+              <option value="Moño estrella">Moño estrella</option>
+            </select>
+          </label>
+          <label>Sombrero
+            <select id="hatSelect">
+              <option value="Sin sombrero">Sin sombrero</option>
+              <option value="Sombrero fresa">Sombrero fresa</option>
+              <option value="Sombrero nube">Sombrero nube</option>
+              <option value="Coronita">Coronita</option>
+            </select>
+          </label>
+          <label>Bufanda
+            <select id="scarfSelect">
+              <option value="Sin bufanda">Sin bufanda</option>
+              <option value="Bufanda lila">Bufanda lila</option>
+              <option value="Bufanda arcoíris">Bufanda arcoíris</option>
+              <option value="Bufanda brillante">Bufanda brillante</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel" id="minigamesPanel">
+        <h2>🎮 Minijuegos suaves</h2>
+        <div class="grid games">
+          <article>
+            <h3>🦋 Atrapar mariposas</h3>
+            <p>Presiona para ayudar al gatito a atrapar mariposas mágicas.</p>
+            <button data-game="butterflies">Jugar</button>
+          </article>
+          <article>
+            <h3>🧶 Perseguir bolitas de lana</h3>
+            <p>¡Cuántas vueltas puede dar tu gatito hoy?</p>
+            <button data-game="yarn">Jugar</button>
+          </article>
+          <article>
+            <h3>☁️ Saltar entre nubes</h3>
+            <p>Sube al cielo pastel dando saltitos tiernos.</p>
+            <button data-game="clouds">Jugar</button>
+          </article>
+        </div>
+        <p id="gameResult" class="result"></p>
+      </section>
+
+      <section class="panel" id="homePanel">
+        <h2>🏡 Casita acogedora</h2>
+        <div class="custom-controls">
+          <label>Paredes
+            <select id="wallSelect">
+              <option value="Rosa algodón">Rosa algodón</option>
+              <option value="Menta suave">Menta suave</option>
+              <option value="Lavanda sueño">Lavanda sueño</option>
+            </select>
+          </label>
+          <label>Piso
+            <select id="floorSelect">
+              <option value="Madera clara">Madera clara</option>
+              <option value="Nubes de felpa">Nubes de felpa</option>
+              <option value="Mosaico estrellita">Mosaico estrellita</option>
+            </select>
+          </label>
+          <label>Luz
+            <select id="lightSelect">
+              <option value="Luz dorada">Luz dorada</option>
+              <option value="Luz lunar">Luz lunar</option>
+              <option value="Luz arcoíris">Luz arcoíris</option>
+            </select>
+          </label>
+        </div>
+        <div id="housePreview" class="house-preview"></div>
+      </section>
+
+      <section class="panel" id="animationsPanel">
+        <h2>✨ Animaciones tiernas</h2>
+        <div class="anim-row">
+          <button id="purrBtn">😽 Ronronear</button>
+          <button id="eyesBtn">👀 Ojitos brillantes</button>
+          <button id="danceBtn">💫 Movimiento suave</button>
+        </div>
+        <p id="animationText">Tus gatitos están listos para recibir mimos.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
